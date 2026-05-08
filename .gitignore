@@ -1,3 +1,7 @@
+# Documentacao local (nao versionada)
+README.md
+RELATORIO.md
+
 # Banco SQLite de fallback (dados locais)
 data/
 *.sqlite
