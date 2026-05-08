@@ -1,0 +1,22 @@
+# Banco SQLite de fallback (dados locais)
+data/
+*.sqlite
+*.sqlite-journal
+
+# Logs
+*.log
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependências (se um dia usar Composer/npm)
+/vendor/
+/node_modules/
